@@ -21,6 +21,8 @@ Check out our [GitHub repository here](https://github.com/jcfitzpatrick12/spectr
 - [Tutorials](https://github.com/jcfitzpatrick12/spectre/wiki/Tutorials)
 - [Contributing](https://github.com/jcfitzpatrick12/spectre/wiki/Contributing)
 
+Track our progress and upcoming features on our [GitHub Project Board](https://github.com/users/jcfitzpatrick12/projects/3).
+
 ## About Us
 
 _Spectre_ is a free and open source receiver-agnostic program for recording and visualising radio spectrograms. It's geared for hobbyists, citizen scientists, and academics who want to achieve scientifically interesting results at low cost. 
