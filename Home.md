@@ -13,7 +13,9 @@
   <img src="gallery/solar_radio_narrowband.png" width="45%" hspace="7" alt="Solar Radio Observations">
 </div>
 
-## Contents
+## Getting started
+
+Check out our [GitHub repository here](https://github.com/jcfitzpatrick12/spectre). Quick links are provided below:  
 
 - [Installation](https://github.com/jcfitzpatrick12/spectre/wiki/Installation)
 - [Tutorials](https://github.com/jcfitzpatrick12/spectre/wiki/Tutorials)
