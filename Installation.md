@@ -38,7 +38,7 @@ If you're new to _Spectre_ and don't have a supported receiver yet, don't worry.
 
 ## Supported Platforms
 
-_Spectre_ is expected to be compatible with most Linux distributions, and offers multi-arch support. The following platforms have been verified:
+_Spectre_ is expected to be compatible with most Linux distributions and offers multi-arch support. The following platforms have been verified:
 
 | Architecture | OS                                                          |
 |--------------|-------------------------------------------------------------|
