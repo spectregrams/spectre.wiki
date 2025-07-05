@@ -34,7 +34,7 @@ _Spectre_ is powered by [GNU Radio](https://www.gnuradio.org/), and can support 
 | USRP B205mini-i  | Ettus Research       |    ❌     |
 | USRP X310        | Ettus Research       |    ❌     |
 
-If you'd like to try _Spectre_, but don't yet have a supported receiver, we have implemented a software-defined receiver called `signal_generator`, which does not require hardware.
+If you're new to _Spectre_ and don't have a supported receiver yet, don't worry. You can explore the program using the built-in `signal_generator` receiver, which works without any extra hardware.
 
 > **Note:** SDRplay clones (i.e., unofficially produced copies of SDRplay receivers) will likely not work with spectre as they are not compatible with the official SDRplay API.  
 
