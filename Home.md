@@ -9,17 +9,13 @@
 </div>
 
 <div align="center">
-  <img src="gallery/finland_comparison.png" width="35%" hspace="7" alt="Solar Radio Observations">
-  <img src="gallery/solar_radio_narrowband.png" width="35%" hspace="7" alt="Solar Radio Observations">
+  <img src="gallery/finland_comparison.png" width="45%" hspace="7" alt="Solar Radio Observations">
+  <img src="gallery/solar_radio_narrowband.png" width="45%" hspace="7" alt="Solar Radio Observations">
 </div>
 
-## Contents
+## About Us
 
-- [Installation](Installation)
-- [Tutorials](Usage)
-- [Contributing](Contributing)
 
-## What is _Spectre_?
 _Spectre_ is a free and open source receiver-agnostic program for recording and visualising radio spectrograms. It's geared for hobbyists, citizen scientists, and academics who want to achieve scientifically interesting results at low cost. 
 
 Offering robust performance on modest hardware, applications include:  
@@ -31,5 +27,12 @@ Offering robust performance on modest hardware, applications include:
 - ⚡ Lightning and atmospheric event detection
 - 📡 RFI monitoring
 
+## **Features**
 
-
+- 💻 Intuitive CLI tool
+- 🐳 Simple installation with Docker
+- 🛰️ Wide receiver support  
+- 💾 Live recording of radio spectrograms and I/Q data  
+- ⚙️ Flexible, configurable data capture
+- ✏️ Backend web server with a discoverable RESTful API
+- 🔧 Developer-friendly and extensible
