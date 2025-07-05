@@ -1,5 +1,3 @@
-# Installation
-
 ## Contents
 
 - [Supported Receivers](#supported-receivers)

@@ -1,5 +1,3 @@
-# Contributing
-
 Have an idea or found a bug? Start by [creating an issue](https://github.com/jcfitzpatrick12/spectre/issues) to suggest features, report bugs, or ask questions.
 
 ## Contents
