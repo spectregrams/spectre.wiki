@@ -5,7 +5,7 @@
 
 ## Recording a spectrogram
 
-In this tutorial, we'll use the _Spectre_ command line interface (CLI) tool to record and visualise spectrogram data. The program is receiver-agnostic, and we'll use the same basic commands to capture data from any receiver.
+In this tutorial, we'll use the _Spectre_ command line interface (CLI) tool to record and visualise spectrogram data. The program is receiver-agnostic, and you can use the same basic commands to capture data from any receiver.
 
 > **Note:** No extra hardware is required to follow this tutorial.
 
