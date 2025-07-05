@@ -14,11 +14,18 @@ In this tutorial, we'll use the _Spectre_ command line interface (CLI) tool to r
    ```bash
    spectre get receivers
    ```
+   <div align="center">
+     <img src="gallery/step1_get_receivers.gif" width="60%" alt="Demo: spectre get receivers">
+   </div>
+
    Each receiver supports different operating modes. For example, a receiver might collect I/Q samples at a fixed centre frequency, or sweep the centre frequency over a range to capture a wider spectrum. In this tutorial, we'll use the `signal_generator` receiver operating in the `cosine_wave` mode. To confirm this is an available operating mode, we can inspect the output of:  
    
    ```bash
    spectre get modes --receiver signal_generator
    ```
+   <div align="center">
+     <img src="gallery/step1_get_modes.gif" width="60%" alt="Demo: spectre get modes">
+   </div>
    
 
 2. **Create a capture config**  
