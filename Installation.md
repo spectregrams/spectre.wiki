@@ -18,11 +18,6 @@ _Spectre_ is powered by [GNU Radio](https://www.gnuradio.org/), and can support 
 | RSPduo           | SDRplay              |    ✅     |
 | RSPdx            | SDRplay              |    ✅     |
 | USRP B200mini    | Ettus Research       |    ✅     |
-| AirspyHF         | Airspy               |    ❌     |
-| BladeRF          | Nuand                |    ❌     |
-| HackRF           | Great Scott Gadgets  |    ❌     |
-| LimeSDR          | Lime Microsystems    |    ❌     |
-| PLUTO            | Analog Devices       |    ❌     |
 | RTLSDR           | RTL-SDR              |    ❌     |
 | RSP1             | SDRplay              |    ❌     |
 | RSP1B            | SDRplay              |    ❌     |
@@ -31,6 +26,11 @@ _Spectre_ is powered by [GNU Radio](https://www.gnuradio.org/), and can support 
 | USRP B210        | Ettus Research       |    ❌     |
 | USRP B205mini-i  | Ettus Research       |    ❌     |
 | USRP X310        | Ettus Research       |    ❌     |
+| AirspyHF         | Airspy               |    ❌     |
+| BladeRF          | Nuand                |    ❌     |
+| HackRF           | Great Scott Gadgets  |    ❌     |
+| LimeSDR          | Lime Microsystems    |    ❌     |
+| PLUTO            | Analog Devices       |    ❌     |
 
 If you're new to _Spectre_ and don't have a supported receiver yet, don't worry. You can explore the program using the built-in `signal_generator` receiver, which works without any extra hardware.
 
