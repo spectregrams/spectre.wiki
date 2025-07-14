@@ -17,17 +17,20 @@ _Spectre_ development spans a few repositories:
 
 ## Development Workflow
 
-We follow [GitHub flow](https://docs.github.com/en/get-started/using-github/github-flow) and use containerised development environments. You can take a look at our PR templates in advance to understand what we expect with contributions. 
+We follow [GitHub flow](https://docs.github.com/en/get-started/using-github/github-flow) and use containerised development environments. Every pull request merged with the `main` branch of `spectre` must be release-ready, and will be published. You can take a look at our PR templates in advance to understand what we expect with contributions. 
 
 Here's how to get started:
 
 1. **Set up the development environment**  
-   Fork the repository and start the development containers:
+   Fork the repository:
    ```bash
    git clone https://github.com/YOUR_USERNAME/spectre.git && cd spectre
+   ```
+   Then build and run the containers:  
+   ```bash
    docker compose --file docker-compose.dev.yml up --build
    ```
-   > **Optional:** Update the `development` stages in each `Dockerfile` to clone your own forks before building the images.
+   > **Optional:** Update the `development` stages in each `Dockerfile` to clone your own forks of `spectre-core` and `gr-spectre` before building the images.
 
 2. **Make your changes**  
    - Use VS Code's [Dev Containers](https://code.visualstudio.com/docs/devcontainers/containers) extension for development
