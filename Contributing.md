@@ -17,7 +17,7 @@ _Spectre_ development spans a few repositories:
 
 ## Development Workflow
 
-We follow [GitHub flow](https://docs.github.com/en/get-started/using-github/github-flow) and use containerised development environments. Every pull request merged with the `main` branch of `spectre` must be release-ready, and will be published. You can take a look at our PR templates in advance to understand what we expect with contributions. 
+We follow [GitHub flow](https://docs.github.com/en/get-started/using-github/github-flow) and use containerised development environments. Every pull request merged with the `main` branch of `spectre` must be release-ready, and will be tagged and published. You can take a look at our PR templates in advance to understand what we expect with contributions. 
 
 Here's how to get started:
 
