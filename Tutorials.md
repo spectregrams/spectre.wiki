@@ -1,6 +1,7 @@
 ## Contents
 
 - [Recording a spectrogram](#recording-a-spectrogram)
+- [Adding support for a new receiver](#adding-support-for-a-new-receiver)
 
 
 ## Recording a spectrogram
@@ -156,3 +157,6 @@ In this tutorial, we'll use the _Spectre_ command line interface (CLI) tool to r
     <div>
       <img src="gifs/spectre_help.gif" width="90%" alt="Demo">
     </div>
+
+## Adding support for a new receiver
+Coming soon 🚧
