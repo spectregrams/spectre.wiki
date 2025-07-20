@@ -18,10 +18,9 @@ _Spectre_ is powered by [GNU Radio](https://www.gnuradio.org/), and can support 
 | RSPduo           | SDRplay              |    ✅     |
 | RSPdx            | SDRplay              |    ✅     |
 | USRP B200mini    | Ettus Research       |    ✅     |
-| RTLSDR           | RTL-SDR              |    ❌     |
-| RSP1             | SDRplay              |    ❌     |
+| RTL-SDR          | RTL-SDR              |    ❌     |
 | RSP1B            | SDRplay              |    ❌     |
-| RSP2             | SDRplay              |    ❌     |
+| RSPdx-R2         | SDRplay              |    ❌     |
 | USRP B200        | Ettus Research       |    ❌     |
 | USRP B210        | Ettus Research       |    ❌     |
 | USRP B205mini-i  | Ettus Research       |    ❌     |
