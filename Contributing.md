@@ -22,7 +22,7 @@ We follow [GitHub flow](https://docs.github.com/en/get-started/using-github/gith
 Here's how to get started:
 
 1. **Set up the development environment**  
-   Fork the repository:
+   Fork the repository, then clone your fork:  
    ```bash
    git clone https://github.com/YOUR_USERNAME/spectre.git && cd spectre
    ```
