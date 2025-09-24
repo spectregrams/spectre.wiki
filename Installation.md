@@ -10,7 +10,7 @@
 
 ## Supported Receivers
 
-_Spectre_ is powered by [GNU Radio](https://www.gnuradio.org/), and can support any receiver with a source block. If you have a receiver that isn't currently supported, [raise an issue](Contributing).
+_Spectre_ is powered by [GNU Radio](https://www.gnuradio.org/), and can support any receiver with a source block. If you have a receiver that isn't currently supported, [raise an issue](Contributing). If there's already an issue, feel free to leave a comment.
 
 | Receiver         | Vendor                | Supported |
 |------------------|----------------------|:---------:|
