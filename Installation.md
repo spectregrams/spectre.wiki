@@ -109,6 +109,15 @@ If you have a physical receiver connected, it's a good idea to verify that the `
    docker exec spectre-server uhd_find_devices
    ```
 
+- For HackRF receivers, run:  
+   ```bash
+   docker exec spectre-server SoapySDRUtil --find=hackrf
+   ```
+   or,
+   ```bash
+   docker exec spectre-server hackrf_info
+   ```
+
 If this is the first time you're running the containers since plugging in the device, it may not be detected. Ensure the receiver is still connected, then restart the `spectre-server` with:  
    ```bash
    docker restart spectre-server
