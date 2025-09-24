@@ -160,3 +160,5 @@ In this tutorial, we'll use the _Spectre_ command line interface (CLI) tool to r
 
 ## Adding support for a new receiver
 Coming soon 🚧
+
+In the meantime, do refer to [this PR](https://github.com/jcfitzpatrick12/spectre-core/pull/57) and [this PR](https://github.com/jcfitzpatrick12/spectre/pull/175), where we provided support for the HackRF One with a fixed center frequency operating mode.
