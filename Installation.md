@@ -111,7 +111,7 @@ If you have a physical receiver connected, it's a good idea to verify that the `
 
 - For HackRF receivers, run:  
    ```bash
-   docker exec spectre-server SoapySDRUtil --find=hackrf
+   docker exec spectre-server SoapySDRUtil --find
    ```
    or,
    ```bash
