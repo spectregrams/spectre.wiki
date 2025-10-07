@@ -69,7 +69,7 @@ In this tutorial, we'll use the _Spectre_ command line interface (CLI) tool to r
                          --seconds 10
    ```
 
-   This will hang for the duration of the capture. In this case, the `--tag` flag indicates which config we want to use. Once complete, view the newly created data files:  
+   In this case, the `--tag` flag indicates which config we want to use. Once complete, view the newly created data files:  
    ```bash
    spectre get files
    ```
@@ -84,7 +84,7 @@ In this tutorial, we'll use the _Spectre_ command line interface (CLI) tool to r
                                --seconds 10
    ```
 
-   This will hang for the duration of the session. Once complete, view the newly created data files:  
+   Once complete, view the newly created data files:  
    ```bash
    spectre get files --extension fits
    ```
