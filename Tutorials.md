@@ -74,7 +74,7 @@ In this tutorial, we'll use the _Spectre_ command line interface (CLI) tool to r
    spectre get files
    ```
 
-   The files with the `.bin` extension are binary files containing the raw 64-bit complex I/Q samples. The files with the `.hdr` extension are binary files containing metadata about the raw I/Q samples.
+   The files with the `.bin` extension are binary files containing the raw 64-bit complex I/Q samples (32 bits for each component). The files with the `.hdr` extension are binary files containing metadata about the raw I/Q samples.
    We can download any resources listed in the output, either by clicking the links, or by using `curl`.
 
 7. **Recording spectrograms**  
