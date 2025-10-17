@@ -111,11 +111,15 @@ If you have a physical receiver connected, it's a good idea to verify that the `
 
 - For HackRF receivers, run:  
    ```bash
-   docker exec spectre-server SoapySDRUtil --find
+   docker exec spectre-server SoapySDRUtil --find"driver=hackrf"
    ```
    or,
    ```bash
    docker exec spectre-server hackrf_info
+   ```
+- For RTL-SDR receivers, run:  
+   ```bash
+   docker exec spectre-server SoapySDRUtil --find"driver=rtlsdr"
    ```
 
 If this is the first time you're running the containers since plugging in the device, it may not be detected. Ensure the receiver is still connected, then restart the `spectre-server` with:  
