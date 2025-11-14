@@ -18,14 +18,14 @@ _Spectre_ is powered by [GNU Radio](https://www.gnuradio.org/), and can support 
 | RSPduo           | SDRplay              |    ✅     |
 | RSPdx            | SDRplay              |    ✅     |
 | USRP B200mini    | Ettus Research       |    ✅     |
+| USRP B200        | Ettus Research       |    ✅     |
+| USRP B210        | Ettus Research       |    ✅     |
+| USRP B205mini-i  | Ettus Research       |    ✅     |
 | HackRF One       | Great Scott Gadgets  |    ✅     |
+| HackRF Pro       | Great Scott Gadgets  |    ✅     |
 | RTL-SDR          | RTL-SDR              |    ✅     |
 | RSP1B            | SDRplay              |    ❌     |
 | RSPdx-R2         | SDRplay              |    ❌     |
-| USRP B200        | Ettus Research       |    ❌     |
-| USRP B210        | Ettus Research       |    ❌     |
-| USRP B205mini-i  | Ettus Research       |    ❌     |
-| USRP X310        | Ettus Research       |    ❌     |
 | AirspyHF         | Airspy               |    ❌     |
 | BladeRF          | Nuand                |    ❌     |
 | LimeSDR          | Lime Microsystems    |    ❌     |
