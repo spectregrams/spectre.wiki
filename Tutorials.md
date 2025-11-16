@@ -40,10 +40,10 @@ In this tutorial, we'll use the _Spectre_ command line interface (CLI) tool to r
    spectre get config --tag my-config
    ```
 
-   For more detail about what each parameter means, and the values it can take, we can inspect the corresponding config template:   
+   For more detail about what each parameter means, and the values it can take, we can inspect the corresponding model:   
    ```bash
-   spectre get mode --receiver signal_generator \
-                    --mode cosine_wave
+   spectre get model --receiver signal_generator \
+                     --mode cosine_wave
    ```
 
 5. **Update the config**  
