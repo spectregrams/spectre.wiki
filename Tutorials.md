@@ -42,8 +42,8 @@ In this tutorial, we'll use the _Spectre_ command line interface (CLI) tool to r
 
    For more detail about what each parameter means, and the values it can take, we can inspect the corresponding config template:   
    ```bash
-   spectre get capture-template --receiver signal_generator \
-                                --mode cosine_wave
+   spectre get mode --receiver signal_generator \
+                    --mode cosine_wave
    ```
 
 5. **Update the config**  
@@ -64,7 +64,7 @@ In this tutorial, we'll use the _Spectre_ command line interface (CLI) tool to r
    We're ready to start capturing data. To record I/Q samples, run:  
    ```bash
    spectre record signal --tag my-config \
-                         --seconds 10
+                         --duration 10
    ```
 
    In this case, the `--tag` flag indicates which config we want to use. Once complete, view the newly created data files:  
@@ -79,7 +79,7 @@ In this tutorial, we'll use the _Spectre_ command line interface (CLI) tool to r
    To record spectrograms, simply run:  
    ```bash
    spectre record spectrograms --tag my-config \
-                               --seconds 10
+                               --duration 10
    ```
 
    Once complete, view the newly created data files:  
