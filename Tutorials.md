@@ -102,7 +102,7 @@ In this tutorial, we'll use the _Spectre_ command line interface (CLI) tool to r
    ```bash
    spectre get files --export data/
    ```
-   Visit the `data` directory, where you can view the spectrogram.
+   This will create a directory called `data` in your current working directory. Find the `png` file and view the spectrogram.
 
 8. **Next steps**  
    We can use the same basic commands to record data from any receiver. Explore all the available commands, starting with:  
