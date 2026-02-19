@@ -15,6 +15,7 @@ _Spectre_ is powered by [GNU Radio](https://www.gnuradio.org/), and can support 
 | Receiver         | Vendor                | Supported |
 |------------------|----------------------|:---------:|
 | RSP1A            | SDRplay              |    ✅     |
+| RSP1B            | SDRplay              |    ✅     |
 | RSPduo           | SDRplay              |    ✅     |
 | RSPdx            | SDRplay              |    ✅     |
 | USRP B200mini    | Ettus Research       |    ✅     |
@@ -24,7 +25,6 @@ _Spectre_ is powered by [GNU Radio](https://www.gnuradio.org/), and can support 
 | HackRF One       | Great Scott Gadgets  |    ✅     |
 | HackRF Pro       | Great Scott Gadgets  |    ✅     |
 | RTL-SDR          | RTL-SDR              |    ✅     |
-| RSP1B            | SDRplay              |    ❌     |
 | RSPdx-R2         | SDRplay              |    ❌     |
 | AirspyHF         | Airspy               |    ❌     |
 | BladeRF          | Nuand                |    ❌     |
