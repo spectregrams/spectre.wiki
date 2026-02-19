@@ -86,20 +86,23 @@ In this tutorial, we'll use the _Spectre_ command line interface (CLI) tool to r
    spectre get files --extension fits
    ```
 
-   Here, we have filtered for the spectrograms which are stored in the FITS file format. In this format, they cannot be directly visualised. To create an image of the spectrogram, use the command:  
+   Here, we have filtered for the spectrograms which are stored in the FITS file format. In this format, they cannot be directly visualised.
+
+   To create an image of the spectrogram, use the command:  
    ```bash
    spectre create plot --tag my-config \
                        --obs-date 2025-07-05 \
                        --start-time 17:23:00 \
                        --end-time 17:24:00 
    ```
-   > **Note:** We'll have to update the datetime flags according to the data we've collected.
+   > **Note:** We'll need to update the datetime flags based on the data we've collected.
+   
+   Finally, export the files to your local filesystem:  
 
-   We should see two horizontal white stripes in the spectrogram:  
-
-   <div>
-     <img src="gallery/cosine_wave_spectrogram.png" width="90%" alt="Demo">
-   </div>
+   ```bash
+   spectre get files --export data/
+   ```
+   Visit the `data` directory, where you can view the spectrogram.
 
 8. **Next steps**  
    We can use the same basic commands to record data from any receiver. Explore all the available commands, starting with:  
