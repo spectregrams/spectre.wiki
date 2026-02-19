@@ -72,7 +72,7 @@ In this tutorial, we'll use the _Spectre_ command line interface (CLI) tool to r
    spectre get files
    ```
 
-   Files with the `.fc32` extension are binary files containing interleaved single-precision complex I/Q samples (32 bits per component). We can download any resources listed in the output, either by clicking the links or by using `curl`.
+   Files with the `.fc32` extension are binary files containing interleaved single-precision complex I/Q samples (32 bits per component). We can download any resources listed in the output by clicking the links, using `curl` or using the `--export` flag on supported commands.
 
 7. **Recording spectrograms**  
    To record spectrograms, simply run:  
