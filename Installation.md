@@ -22,6 +22,7 @@ _Spectre_ is powered by [GNU Radio](https://www.gnuradio.org/), and can support 
 | USRP B200        | Ettus Research       |    ✅     |
 | USRP B210        | Ettus Research       |    ✅     |
 | USRP B205mini-i  | Ettus Research       |    ✅     |
+| USRP B206mini    | Ettus Research       |    ✅     |
 | HackRF One       | Great Scott Gadgets  |    ✅     |
 | HackRF Pro       | Great Scott Gadgets  |    ✅     |
 | RTL-SDR          | RTL-SDR              |    ✅     |
