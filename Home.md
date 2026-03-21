@@ -35,6 +35,9 @@ Powered by [GNU Radio](https://www.gnuradio.org/) and [FFTW](https://www.fftw.or
 - Lightning and atmospheric event detection
 - RFI monitoring
 
+> [!IMPORTANT]
+> We're now building [Polyspectre](http://polyspectre.org/): a global network of low-cost, narrowband FFT spectrometers for solar radio observations.
+
 ## **Features**
 
 - Simple installation with Docker
