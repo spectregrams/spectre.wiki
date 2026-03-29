@@ -12,7 +12,6 @@ _Spectre_ development spans a few repositories:
 | Repository | Description |
 |------------|-------------|
 | [spectre](https://github.com/jcfitzpatrick12/spectre) | Main application repository |
-| [spectre-core](https://github.com/jcfitzpatrick12/spectre-core) | Python package containing server-side implementations |
 | [gr-spectre](https://github.com/jcfitzpatrick12/gr-spectre) | Custom GNU Radio blocks |
 
 ## Development Workflow
@@ -30,11 +29,11 @@ Here's how to get started:
    ```bash
    docker compose --file docker-compose.dev.yml up --build
    ```
-   > **Optional:** Update the `development` stages in each `Dockerfile` to clone your own forks of `spectre-core` and `gr-spectre` before building the images.
+   > **Optional:** Update the `development` stages in each `Dockerfile` to clone your own fork of `gr-spectre` before building the images.
 
 2. **Make your changes**  
    - Use VS Code's [Dev Containers](https://code.visualstudio.com/docs/devcontainers/containers) extension for development
-   - Develop inside the `spectre-dev-server` container for work on the `backend` directory, `spectre-core`, or `gr-spectre`
+   - Develop inside the `spectre-dev-server` container for work on the `backend` directory or `gr-spectre`
    - Develop inside the `spectre-dev-cli` container for work in the `cli` directory
 
 3. **Submit your contribution**  
