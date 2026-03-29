@@ -15,13 +15,13 @@
 
 ## Getting started
 
-Check out our [GitHub repository here](https://github.com/jcfitzpatrick12/spectre). Quick links are provided below:  
+Check out our [GitHub repository here](https://github.com/spectregrams/spectre). Quick links are provided below:  
 
-- [Installation](https://github.com/jcfitzpatrick12/spectre/wiki/Installation)
-- [Tutorials](https://github.com/jcfitzpatrick12/spectre/wiki/Tutorials)
-- [Contributing](https://github.com/jcfitzpatrick12/spectre/wiki/Contributing)
+- [Installation](https://github.com/spectregrams/spectre/wiki/Installation)
+- [Tutorials](https://github.com/spectregrams/spectre/wiki/Tutorials)
+- [Contributing](https://github.com/spectregrams/spectre/wiki/Contributing)
 
-Track our progress and upcoming features on our [GitHub Project Board](https://github.com/users/jcfitzpatrick12/projects/3).
+Track our progress and upcoming features on our [GitHub Project Board](https://github.com/users/spectregrams/projects/1).
 
 ## About Us
 
@@ -48,4 +48,4 @@ Powered by [GNU Radio](https://www.gnuradio.org/) and [FFTW](https://www.fftw.or
 - Short and long-form recordings
 - Compatible with [inspectrum](https://github.com/miek/inspectrum)
 
-ℹ️ Looking for a lightweight alternative? Check out [_Spectrel_](https://github.com/jcfitzpatrick12/spectre-lite), a stripped-back derivative of _Spectre_, written in pure C. No Docker required.
+ℹ️ Looking for a lightweight alternative? Check out [_Spectrel_](https://github.com/spectregrams/spectrel), a stripped-back derivative of _Spectre_, written in pure C. No Docker required.
