@@ -1,4 +1,4 @@
-Have an idea or found a bug? Start by [creating an issue](https://github.com/jcfitzpatrick12/spectre/issues) to suggest features, report bugs, or ask questions.
+Have an idea or found a bug? Start by [creating an issue](https://github.com/spectregrams/spectre/issues) to suggest features, report bugs, or ask questions.
 
 ## Contents
 
@@ -11,8 +11,8 @@ _Spectre_ development spans a few repositories:
 
 | Repository | Description |
 |------------|-------------|
-| [spectre](https://github.com/jcfitzpatrick12/spectre) | Main application repository |
-| [gr-spectre](https://github.com/jcfitzpatrick12/gr-spectre) | Custom GNU Radio blocks |
+| [spectre](https://github.com/spectregrams/spectre) | Main application repository |
+| [gr-spectre](https://github.com/spectregrams/gr-spectre) | Custom GNU Radio blocks |
 
 ## Development Workflow
 
