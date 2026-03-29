@@ -66,7 +66,7 @@ To get going, you'll need the following installed on your machine:
 1. **Clone the repository**  
    Clone the GitHub repository and navigate to its root directory:  
    ```bash
-   git clone https://github.com/jcfitzpatrick12/spectre.git && cd spectre
+   git clone https://github.com/spectregrams/spectre.git && cd spectre
    ```
 
 2. **Configure your host**  
