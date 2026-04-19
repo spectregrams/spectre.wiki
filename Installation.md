@@ -12,8 +12,8 @@
 
 _Spectre_ is powered by [GNU Radio](https://www.gnuradio.org/), and can support any receiver with a source block. If you have a receiver that isn't currently supported, [raise an issue](Contributing). If there's already an issue, feel free to leave a comment.
 
-| Receiver         | Vendor                | Supported (amd64) | Supported (arm64) |
-|------------------|----------------------|:------------------:|:-----------------:|
+| Receiver         | Vendor                | Supported (`linux/amd64`) | Supported (`linux/arm64`) |
+|------------------|----------------------|:--------------------------:|:-------------------------:|
 | RSP1A            | SDRplay              |    ✅     |    ✅     |
 | RSP1B            | SDRplay              |    ✅     |    ✅     |
 | RSPduo           | SDRplay              |    ✅     |    ✅     |
@@ -43,7 +43,7 @@ _Spectre_ is expected to be compatible with most Linux distributions and offers 
 
 | Architecture | OS                                                          |
 |--------------|-------------------------------------------------------------|
-| x86_64       | Ubuntu Desktop (22.04)                                      |
+| amd64        | Ubuntu Desktop (22.04)                                      |
 | arm64        | Ubuntu Desktop (22.04)                                      |
 | arm64        | Raspberry Pi OS (Desktop)                                   |
 | arm64        | Raspberry Pi OS  (Lite)                                      |
