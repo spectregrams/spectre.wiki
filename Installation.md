@@ -12,26 +12,26 @@
 
 _Spectre_ is powered by [GNU Radio](https://www.gnuradio.org/), and can support any receiver with a source block. If you have a receiver that isn't currently supported, [raise an issue](Contributing). If there's already an issue, feel free to leave a comment.
 
-| Receiver         | Vendor                | Supported |
-|------------------|----------------------|:---------:|
-| RSP1A            | SDRplay              |    ✅     |
-| RSP1B            | SDRplay              |    ✅     |
-| RSPduo           | SDRplay              |    ✅     |
-| RSPdx            | SDRplay              |    ✅     |
-| USRP B200mini    | Ettus Research       |    ✅     |
-| USRP B200        | Ettus Research       |    ✅     |
-| USRP B210        | Ettus Research       |    ✅     |
-| USRP B205mini-i  | Ettus Research       |    ✅     |
-| USRP B206mini    | Ettus Research       |    ✅     |
-| HackRF One       | Great Scott Gadgets  |    ✅     |
-| HackRF Pro       | Great Scott Gadgets  |    ✅     |
-| RTL-SDR          | RTL-SDR              |    ✅     |
-| RX-888 MK II     | Open-source          |    ✅     |
-| RSPdx-R2         | SDRplay              |    ❌     |
-| AirspyHF         | Airspy               |    ❌     |
-| BladeRF          | Nuand                |    ❌     |
-| LimeSDR          | Lime Microsystems    |    ❌     |
-| PLUTO            | Analog Devices       |    ❌     |
+| Receiver         | Vendor                | Supported (amd64) | Supported (arm64) |
+|------------------|----------------------|:------------------:|:-----------------:|
+| RSP1A            | SDRplay              |    ✅     |    ✅     |
+| RSP1B            | SDRplay              |    ✅     |    ✅     |
+| RSPduo           | SDRplay              |    ✅     |    ✅     |
+| RSPdx            | SDRplay              |    ✅     |    ✅     |
+| USRP B200mini    | Ettus Research       |    ✅     |    ✅     |
+| USRP B200        | Ettus Research       |    ✅     |    ✅     |
+| USRP B210        | Ettus Research       |    ✅     |    ✅     |
+| USRP B205mini-i  | Ettus Research       |    ✅     |    ✅     |
+| USRP B206mini    | Ettus Research       |    ✅     |    ✅     |
+| HackRF One       | Great Scott Gadgets  |    ✅     |    ✅     |
+| HackRF Pro       | Great Scott Gadgets  |    ✅     |    ✅     |
+| RTL-SDR          | RTL-SDR              |    ✅     |    ✅     |
+| RX-888 MK II     | Open-source          |    ✅     |    ❌     |
+| RSPdx-R2         | SDRplay              |    ❌     |    ❌     |
+| AirspyHF         | Airspy               |    ❌     |    ❌     |
+| BladeRF          | Nuand                |    ❌     |    ❌     |
+| LimeSDR          | Lime Microsystems    |    ❌     |    ❌     |
+| PLUTO            | Analog Devices       |    ❌     |    ❌     |
 
 If you're new to _Spectre_ and don't have a supported receiver yet, don't worry. You can explore the program using the built-in `signal_generator` receiver, which works without any extra hardware.
 
