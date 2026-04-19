@@ -26,6 +26,7 @@ _Spectre_ is powered by [GNU Radio](https://www.gnuradio.org/), and can support 
 | HackRF One       | Great Scott Gadgets  |    ✅     |
 | HackRF Pro       | Great Scott Gadgets  |    ✅     |
 | RTL-SDR          | RTL-SDR              |    ✅     |
+| RX-888 MK II     | Open-source          |    ✅     |
 | RSPdx-R2         | SDRplay              |    ❌     |
 | AirspyHF         | Airspy               |    ❌     |
 | BladeRF          | Nuand                |    ❌     |
@@ -121,6 +122,10 @@ If you have a physical receiver connected, it's a good idea to verify that the `
 - For RTL-SDR receivers, run:  
    ```bash
    docker exec spectre-server SoapySDRUtil --find="driver=rtlsdr"
+   ```
+- For RX-888 MK II receivers, run:
+   ```bash
+   docker exec spectre-server SoapySDRUtil --find="driver=SDDC"
    ```
 
 If this is the first time you're running the containers since plugging in the device, it may not be detected. Ensure the receiver is still connected, then restart the `spectre-server` with:  
