@@ -12,8 +12,8 @@
 
 _Spectre_ is powered by [GNU Radio](https://www.gnuradio.org/), and can support any receiver with a source block. If you have a receiver that isn't currently supported, [raise an issue](Contributing). If there's already an issue, feel free to leave a comment.
 
-| Receiver         | Vendor                | Supported (`linux/amd64`) | Supported (`linux/arm64`) |
-|------------------|----------------------|:--------------------------:|:-------------------------:|
+| Receiver         | Vendor                | Supported |
+|------------------|-----------------------|:---------:|
 | RSP1A            | SDRplay              |    ✅     |    ✅     |
 | RSP1B            | SDRplay              |    ✅     |    ✅     |
 | RSPduo           | SDRplay              |    ✅     |    ✅     |
@@ -26,12 +26,7 @@ _Spectre_ is powered by [GNU Radio](https://www.gnuradio.org/), and can support 
 | HackRF One       | Great Scott Gadgets  |    ✅     |    ✅     |
 | HackRF Pro       | Great Scott Gadgets  |    ✅     |    ✅     |
 | RTL-SDR          | RTL-SDR              |    ✅     |    ✅     |
-| RX-888 MK II     | Open-source          |    ✅     |    ❌     |
-| RSPdx-R2         | SDRplay              |    ❌     |    ❌     |
-| AirspyHF         | Airspy               |    ❌     |    ❌     |
-| BladeRF          | Nuand                |    ❌     |    ❌     |
-| LimeSDR          | Lime Microsystems    |    ❌     |    ❌     |
-| PLUTO            | Analog Devices       |    ❌     |    ❌     |
+| RX-888 MK II     | Open-source          |    ✅     |    ✅     |
 
 If you're new to _Spectre_ and don't have a supported receiver yet, don't worry. You can explore the program using the built-in `signal_generator` receiver, which works without any extra hardware.
 
