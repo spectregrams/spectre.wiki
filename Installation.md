@@ -108,7 +108,7 @@ If you have a physical receiver connected, it's a good idea to verify that the `
 
 - For HackRF receivers, run:  
    ```bash
-   docker exec spectre-server SoapySDRUtil --find="driver=hackrf"
+   docker exec spectre-server SoapySDRUtil --probe="driver=hackrf"
    ```
    or,
    ```bash
