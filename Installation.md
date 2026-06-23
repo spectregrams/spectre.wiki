@@ -128,6 +128,13 @@ If this is the first time you're running the containers since plugging in the de
    docker restart spectre-server
    ```
 
+### Post-installation
+When streaming at high sample rates, you may wish to disable Linux’s per-device USB buffer-memory limit with:  
+
+```bash
+options usbcore usbfs_memory_mb=0`
+```
+
 ### **Run the CLI without Docker**
 You can also run the CLI locally, without the `spectre-cli` container.
 
