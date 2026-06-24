@@ -93,7 +93,7 @@ To get going, you'll need the following installed on your machine:
    spectre --help
    ```
    
-### **Post-installation**  
+### **Check your device is connected**  
 If you have a physical receiver connected, it's a good idea to verify that the `spectre-server` can detect it.
 
 - For SDRplay receivers, run:  
@@ -127,7 +127,7 @@ If this is the first time you're running the containers since plugging in the de
    ```bash
    docker restart spectre-server
    ```
-
+### **Streaming at high sample rates** 
 When streaming at high sample rates, you may wish to disable Linux’s per-device USB buffer-memory limit with:  
 ```bash
 echo 0 | sudo tee /sys/module/usbcore/parameters/usbfs_memory_mb
