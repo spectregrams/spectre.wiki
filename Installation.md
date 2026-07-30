@@ -99,16 +99,17 @@ If you have a physical receiver connected, first find the name of your receiver:
 spectre get receivers
 ```
 
-Then, check it's detected:  
+Then, check it's found:  
 
 ```bash
 spectre get receiver --receiver <receiver>
 ```
 
-If this is the first time you're running the containers since plugging in the device, it may not be detected. Ensure the receiver is still connected, then restart the program:   
-   ```bash
-   docker compose restart
-   ```
+No luck? Ensure the receiver is still connected, then restart the program:  
+```bash
+docker compose restart
+```
+
 ### **Streaming at high sample rates** 
 When streaming at high sample rates, you may wish to disable Linux’s per-device USB buffer-memory limit with:  
 ```bash
