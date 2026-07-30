@@ -5,7 +5,7 @@
 - [Quick Start](#quick-start)
   - [Prerequisites](#prerequisites)
   - [Getting started](#getting-started)
-  - [Check your receiver is detected](#check-your-receiver-is-connected)
+  - [Check your receiver is connected](#check-your-receiver-is-connected)
   - [Streaming at high sample rates](#streaming-at-high-sample-rates)
   - [Run the CLI without Docker](#run-the-cli-without-docker)
 
