@@ -1,15 +1,15 @@
 ## Contents
 
-- [Supported Receivers](#supported-receivers)
-- [Supported Platforms](#supported-platforms)
-- [Quick Start](#quick-start)
+- [Supported receivers](#supported-receivers)
+- [Supported platforms](#supported-platforms)
+- [Quick start](#quick-start)
   - [Prerequisites](#prerequisites)
   - [Getting started](#getting-started)
   - [Check your receiver is connected](#check-your-receiver-is-connected)
   - [Streaming at high sample rates](#streaming-at-high-sample-rates)
   - [Run the CLI without Docker](#run-the-cli-without-docker)
 
-## Supported Receivers
+## Supported receivers
 
 _Spectre_ is powered by [GNU Radio](https://www.gnuradio.org/), and can support any receiver with a source block. If you have a receiver that isn't currently supported, [raise an issue](Contributing). If there's already an issue, feel free to leave a comment.
 
@@ -33,7 +33,7 @@ If you're new to _Spectre_ and don't have a supported receiver yet, don't worry.
 
 > **Note:** SDRplay clones (i.e., unofficially produced copies of SDRplay receivers) will likely not work with _Spectre_ as they are not compatible with the official SDRplay API.  
 
-## Supported Platforms
+## Supported platforms
 
 _Spectre_ is expected to be compatible with most Linux distributions and offers multi-arch support. The following platforms have been verified:
 
@@ -48,7 +48,7 @@ If you're having trouble on your platform or device, [raise an issue](Contributi
 
 > **Note:** macOS compatibility will be explored in the future.
 
-## Quick Start 
+## Quick start 
 
 ### **Prerequisites**
 To get going, you'll need the following installed on your machine:  
