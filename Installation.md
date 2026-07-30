@@ -6,6 +6,7 @@
   - [Prerequisites](#prerequisites)
   - [Getting started](#getting-started)
   - [Check your receiver is detected](#check-your-receiver-is-detected)
+  - [Streaming at high sample rates](#streaming-at-high-sample-rates)
   - [Run the CLI without Docker](#run-the-cli-without-docker)
 
 ## Supported Receivers
@@ -70,7 +71,7 @@ To get going, you'll need the following installed on your machine:
    ```bash
    chmod +x setup.sh && sudo ./setup.sh
    ```
-   This is __required__ to run the `spectre-server` as a non-root user, which is the default behaviour.
+   This is __required__ to run the backend server as a non-root user, which is the default behaviour.
 
 3. **Start the containers**  
    Ensure any receivers are connected, then create and run the containers in the background:  
@@ -79,13 +80,11 @@ To get going, you'll need the following installed on your machine:
    ```
    > **Optional:** Omit the `--detach` flag, if you'd like to run them in the foreground. Everything works the same, but you'll have to open a new terminal tab for the next steps.
 
-4. **Create an alias for the CLI**  
-   In a new terminal tab, set up the following alias:    
+4. **Set up the CLI**  
+   See [Run the CLI without Docker](#run-the-cli-without-docker) or set up the following alias:    
    ```bash
    alias spectre='docker exec spectre-cli spectre'
    ```
-   This lets you run `spectre-cli` commands as if they were executed directly on the host.
-
 
 5. **Good to go!**  
    Verify everything is up and running with:    
@@ -93,39 +92,16 @@ To get going, you'll need the following installed on your machine:
    spectre --help
    ```
    
-### **Check your device is connected**  
-If you have a physical receiver connected, it's a good idea to verify that the `spectre-server` can detect it.
+### **Check your receiver is connected**  
+If you have a physical receiver connected, check it's detected by running:  
 
-- For SDRplay receivers, run:  
-   ```bash
-   docker exec spectre-server sdrplay_find_devices
-   ```
-   
-- For USRP receivers, run:  
-   ```bash
-   docker exec spectre-server uhd_find_devices
-   ```
+```bash
+spectre get receiver --receiver <receiver>
+```
 
-- For HackRF receivers, run:  
+If this is the first time you're running the containers since plugging in the device, it may not be detected. Ensure the receiver is still connected, then restart the program:   
    ```bash
-   docker exec spectre-server SoapySDRUtil --probe="driver=hackrf"
-   ```
-   or,
-   ```bash
-   docker exec spectre-server hackrf_info
-   ```
-- For RTL-SDR receivers, run:  
-   ```bash
-   docker exec spectre-server SoapySDRUtil --probe="driver=rtlsdr"
-   ```
-- For RX-888 MK II receivers, run:
-   ```bash
-   docker exec spectre-server SoapySDRUtil --probe="driver=SDDC"
-   ```
-
-If this is the first time you're running the containers since plugging in the device, it may not be detected. Ensure the receiver is still connected, then restart the `spectre-server` with:  
-   ```bash
-   docker restart spectre-server
+   docker compose restart
    ```
 ### **Streaming at high sample rates** 
 When streaming at high sample rates, you may wish to disable Linux’s per-device USB buffer-memory limit with:  
@@ -134,8 +110,6 @@ echo 0 | sudo tee /sys/module/usbcore/parameters/usbfs_memory_mb
 ```
 
 ### **Run the CLI without Docker**
-You can also run the CLI locally, without the `spectre-cli` container.
-
 1. **Create and activate a Python virtual environment**  
    Create and activate a Python virtual environment dedicated for the `spectre-cli`:  
    ```bash
