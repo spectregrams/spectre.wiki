@@ -93,7 +93,7 @@ To get going, you'll need the following installed on your machine:
    ```
    
 ### **Check your receiver is connected**  
-If you have a physical receiver connected, first find the name of your receiver:  
+If you have a physical receiver connected, first find its name:  
 
 ```bash
 spectre get receivers
