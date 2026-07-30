@@ -10,9 +10,6 @@
   - [Run the CLI without Docker](#run-the-cli-without-docker)
 
 ## Supported receivers
-
-_Spectre_ is powered by [GNU Radio](https://www.gnuradio.org/), and can support any receiver with a source block. If you have a receiver that isn't currently supported, [raise an issue](Contributing). If there's already an issue, feel free to leave a comment.
-
 | Receiver         | Vendor                | Supported |
 |------------------|-----------------------|:---------:|
 | RSP1A            | SDRplay              |    ✅     |    ✅     |
@@ -29,7 +26,7 @@ _Spectre_ is powered by [GNU Radio](https://www.gnuradio.org/), and can support 
 | RTL-SDR          | RTL-SDR              |    ✅     |    ✅     |
 | RX-888 MK II     | Open-source          |    ✅     |    ✅     |
 
-If you're new to _Spectre_ and don't have a supported receiver yet, don't worry. You can explore the program using the built-in `signal_generator` receiver, which works without any extra hardware.
+If you have a receiver that isn't currently supported, [raise an issue](Contributing). If there's already an issue, feel free to leave a comment.
 
 > **Note:** SDRplay clones (i.e., unofficially produced copies of SDRplay receivers) will likely not work with _Spectre_ as they are not compatible with the official SDRplay API.  
 
@@ -71,7 +68,6 @@ To get going, you'll need the following installed on your machine:
    ```bash
    chmod +x setup.sh && sudo ./setup.sh
    ```
-   This is __required__ to run the backend server as a non-root user, which is the default behaviour.
 
 3. **Start the containers**  
    Ensure any receivers are connected, then create and run the containers in the background:  
