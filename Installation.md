@@ -101,10 +101,13 @@ Then, check it's found:
 spectre get receiver --receiver <receiver>
 ```
 
-No luck? Ensure the receiver is still connected, then restart the program:  
+No luck? Try and probe it a couple of times with the same command - some devices are a little flaky. You can restart try and restart the program:   
+
 ```bash
 docker compose restart
 ```
+
+Then try again.
 
 ### **Streaming at high sample rates** 
 When streaming at high sample rates, you may wish to disable Linux’s per-device USB buffer-memory limit with:  
