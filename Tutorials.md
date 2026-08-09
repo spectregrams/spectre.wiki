@@ -1,7 +1,7 @@
 ## Contents
 
 - [Recording a spectrogram](#recording-a-spectrogram)
-- [Managing recordings and logs](#managing-recordings)
+- [Managing recordings](#managing-recordings)
 
 ## Recording a spectrogram
 
