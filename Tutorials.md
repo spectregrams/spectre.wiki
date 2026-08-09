@@ -1,7 +1,7 @@
 ## Contents
 
 - [Recording a spectrogram](#recording-a-spectrogram)
-- [Managing recordings and logs](#managing-recordings-and-logs)
+- [Managing recordings and logs](#managing-recordings)
 
 ## Recording a spectrogram
 
@@ -111,9 +111,9 @@ In this tutorial, we'll use the _Spectre_ command line interface (CLI) tool to r
    spectre --help
    ```
 
-## Managing recordings and logs
+## Managing recordings
 
-In this tutorial, we'll use the _Spectre_ command line interface (CLI) tool to start, track and stop recordings, and to inspect the logs they produce. As before, the commands are receiver-agnostic. We'll build on the config created in the [previous tutorial](#recording-a-spectrogram).
+In this tutorial, we'll use the _Spectre_ command line interface (CLI) tool to start, track and stop recordings. As before, the commands are receiver-agnostic. We'll build on the config created in the [previous tutorial](#recording-a-spectrogram).
 
 > **Note:** No extra hardware is required to follow this tutorial. If you have not already created the `my-config` config, follow steps 1–5 of the previous tutorial first.
 
@@ -143,13 +143,13 @@ In this tutorial, we'll use the _Spectre_ command line interface (CLI) tool to s
    ```bash
    spectre get recordings --state running
    ```
-
+   or,
    ```bash
    spectre get recordings --state completed --state failed
    ```
 
 3. **Inspect a recording**  
-   To read the metadata for a specific recording, along with the workers it spawned:
+   To read metadata for a recording:  
    ```bash
    spectre get recording --recording-id <id>
    ```
@@ -186,7 +186,7 @@ In this tutorial, we'll use the _Spectre_ command line interface (CLI) tool to s
    ```bash
    spectre get logs --process-type worker
    ```
-
+   or,
    ```bash
    spectre get logs --process-type server
    ```
