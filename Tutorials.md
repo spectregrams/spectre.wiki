@@ -91,12 +91,8 @@ In this tutorial, we'll use the _Spectre_ command line interface (CLI) tool to r
 
    To create an image of the spectrogram, use the command:  
    ```bash
-   spectre create plot --tag my-config \
-                       --obs-date 2025-07-05 \
-                       --start-time 17:23:00 \
-                       --end-time 17:24:00 
+   spectre create plot --tag my-config --show
    ```
-   > **Note:** We'll need to update the datetime flags based on the data we've collected.
    
    Finally, export the files to your local filesystem:  
 
